@@ -1,0 +1,118 @@
+body {
+    background-color: #fffbda;
+    color: #917d41;
+    cursor: default;
+}
+
+header {
+    text-align: center;
+}
+
+header img {
+    width: 8%;
+    padding: 20px;
+}
+
+header p {
+    font-style: italic;
+}
+
+nav {
+    text-align: center;
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: #917d41;
+}
+
+a:hover {
+    color: #d2c6a1;
+}
+
+.beranda-main {
+    text-align: center;
+}
+
+.beranda-title {
+    text-align: center;
+}
+
+.p-about {
+    text-align: left;
+    text-indent: 25px;
+}
+
+.img-restaurant {
+    width: 40%;
+}
+
+.quotes {
+    color: #947929;
+}
+
+.layanan {
+    text-align: left;
+}
+
+.main-menu {
+    text-align: center;
+}
+
+.main-menu h2 {
+    margin: 30px;
+}
+
+.table-menu table {
+    width: 90%;
+    margin: 0 auto 20px;
+
+}
+
+.table-menu table thead {
+    background-color: #fdf292;
+}
+
+.table-menu th,
+.table-menu td {
+    padding: 10px;
+    box-shadow: 0 2px 10px -2px #0000001a;
+    border-radius: 7px;
+}
+
+.table-menu td {
+    background-color: #f9f7ea;
+}
+
+.table-menu img {
+    width: 120px;
+}
+
+.kontak-main h2{
+    text-align: center;
+}
+
+.kontak-main input,
+.kontak-main textarea {
+    padding: 5px;
+    border-radius: 12px;
+    border: 1px solid #947929;
+}
+
+button {
+    color: #917d41;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 13px;
+    background-color: #d8cfb5;
+}
+
+button:hover {
+    background-color: #e9e4d6;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+}
